@@ -1,5 +1,9 @@
 # CLEO Apply Challenge
 
+→ We found this problem during the Hackfest, but didn't have time to tackle it there. Moved into [issue #495](https://github.com/eclipse-opendut/opendut/issues/495).
+
+---
+
 Currently, it is possible with `opendut-cleo apply` to specify a leader peer that isn't even in the cluster (in fact, presumably, any random UUID can be specified).
 This should be blocked by the backend in `opendut-carl/src/manager/cluster_manager/create_cluster_descriptor.rs`.
 
@@ -16,7 +20,7 @@ You can find a sample configuration for `opendut-cleo apply` in the openDuT repo
 
 
 
-* [ ] If the leader peer is not part of the cluster, we will need to return an a `CreateClusterDescriptorError::LeaderNotInCluster` error.
+* [ ] If the leader peer is not part of the cluster, we will need to return a `CreateClusterDescriptorError::LeaderNotInCluster` error.
       Before you start implementing, write a unit test.
 
 
@@ -27,4 +31,3 @@ You can find a sample configuration for `opendut-cleo apply` in the openDuT repo
 
 
 * [ ] Remove the comment `//TODO: check if peer exists` in CLEO. 😅
-
