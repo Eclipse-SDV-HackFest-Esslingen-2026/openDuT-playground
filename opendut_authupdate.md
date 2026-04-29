@@ -71,3 +71,4 @@ At the Esslingen Hackfest 2026, the focus was on:
 These ideas aim to make OpenDuT more **secure, user-friendly, and aligned with modern software expectations**.
 
 ---
+Contributors - Abhishek Vijay Potekar & Raihan Soniwala
